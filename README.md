@@ -43,3 +43,14 @@ VS Codeの「Dev Containers」機能を利用し、**「環境構築（Docker）
 1. ホストPC側の workspaces/ ディレクトリ内に、新しいワークスペースのフォルダを作成（または git clone）する
 2. VS Codeのコンテナを再起動（Rebuild）する  
 VS Codeのコマンドパレット（Ctrl+Shift+P または Cmd+Shift+P）から Dev Containers: Rebuild Container を実行
+
+## Dockerfile で入れている主な ROS 2 パッケージ
+`ros-humble-desktop` のほかに、次を入れている。
+
+| パッケージ | 用途 |
+|---|---|
+| `ros-humble-grid-map-msgs` | `grid_map_msgs/GridMap`。OperaSim が送る地形の高さの格子（`/d37pxi_24/soil_state`）の型 |
+| `ros-humble-grid-map-ros` | GridMap のメッセージと grid_map の変換（C++） |
+| `ros-humble-grid-map-rviz-plugin` | RViz2 で GridMap を面として表示する |
+
+パッケージを足したあとは、Dev Containers: Rebuild Container でコンテナを作り直す。

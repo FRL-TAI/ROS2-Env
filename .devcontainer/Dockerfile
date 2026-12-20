@@ -58,6 +58,17 @@ RUN apt-get update && \
     python3-ipykernel && \
     rm -rf /var/lib/apt/lists/*
 
+# 地形の高さの格子（grid_map）のメッセージ・変換・RViz の表示
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends \
+    ros-humble-grid-map-msgs \
+    ros-humble-grid-map-ros \
+    ros-humble-grid-map-rviz-plugin && \
+    rm -rf /var/lib/apt/lists/*
+#   grid-map-msgs        : grid_map_msgs/GridMap（Unity が送る /d37pxi_24/soil_state の型）
+#   grid-map-ros         : GridMap のメッセージと grid_map の変換（C++）
+#   grid-map-rviz-plugin : RViz2 で GridMap を面として表示する
+
 # 開発・デバッグ用のツール
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
