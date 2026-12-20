@@ -65,7 +65,7 @@ RUN apt-get update && \
     ros-humble-grid-map-ros \
     ros-humble-grid-map-rviz-plugin && \
     rm -rf /var/lib/apt/lists/*
-#   grid-map-msgs        : grid_map_msgs/GridMap（Unity が送る /d37pxi_24/soil_state の型）
+#   grid-map-msgs        : grid_map_msgs/GridMap（Unity が送る /sim/terrain_truth の型）
 #   grid-map-ros         : GridMap のメッセージと grid_map の変換（C++）
 #   grid-map-rviz-plugin : RViz2 で GridMap を面として表示する
 

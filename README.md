@@ -49,7 +49,7 @@ VS Codeのコマンドパレット（Ctrl+Shift+P または Cmd+Shift+P）から
 
 | パッケージ | 用途 |
 |---|---|
-| `ros-humble-grid-map-msgs` | `grid_map_msgs/GridMap`。OperaSim が送る地形の高さの格子（`/d37pxi_24/soil_state`）の型 |
+| `ros-humble-grid-map-msgs` | `grid_map_msgs/GridMap`。OperaSim が送る地形の高さの格子（`/sim/terrain_truth`）の型 |
 | `ros-humble-grid-map-ros` | GridMap のメッセージと grid_map の変換（C++） |
 | `ros-humble-grid-map-rviz-plugin` | RViz2 で GridMap を面として表示する |
 
